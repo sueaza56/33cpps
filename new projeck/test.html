@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <link rel="stylesheet" href="stylemain.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Itim&display=swap" rel="stylesheet">
+
+<title>Tep 3/3 CPPS</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background-image:url('1_3.jpg');
+    background-size: cover;
+    background-position: center;
+    color:#111;
+}
+
+/* ===== NAVBAR ===== */
+
+nav{
+    width:100%;
+    padding:20px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #eee;
+    position:sticky;
+    top:0;
+    background:white;
+    z-index:100;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.menu{
+    display:flex;
+    gap:20px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#333;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#0077ff;
+}
+
+
+.menu h{
+    text-decoration:none;
+    color:#000000;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.menu h:hover{
+    color:#ff0000;
+}
+
+/* ===== HERO ===== */
+
+.hero{
+    width:100%;
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:50px;
+}
+
+.hero-box{
+    max-width:1200px;
+    width:100%;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+/* LEFT */
+
+.left h1{
+    font-size:60px;
+    line-height:1.1;
+    margin-bottom:20px;
+}
+
+.left p{
+    font-size:18px;
+    color:#666;
+    margin-bottom:30px;
+}
+
+.buttons{
+    display:flex;
+    gap:20px;
+}
+
+.btn{
+    padding:15px 30px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.btn-primary{
+    background:#111;
+    color:white;
+}
+
+.btn-primary:hover{
+    transform:translateY(-5px);
+}
+
+.btn-secondary{
+    background:#f2f2f2;
+}
+
+.btn-secondary:hover{
+    background:#ddd;
+}
+
+/* RIGHT */
+
+.memory-card{
+    background:white;
+    border-radius:24px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    animation:float 4s ease-in-out infinite;
+}
+
+.memory-title{
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+.memory-list{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.memory-item{
+    background:#f8f8f8;
+    padding:20px;
+    border-radius:16px;
+    transition:0.3s;
+}
+
+.memory-item:hover{
+    transform:translateX(5px);
+    background:#f0f0f0;
+}
+
+/* ===== ANIMATION ===== */
+
+@keyframes float{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-10px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+/* ===== MOBILE ===== */
+
+@media(max-width:900px){
+
+    nav{
+        padding:20px;
+    }
+
+    .hero-box{
+        grid-template-columns:1fr;
+    }
+
+    .left h1{
+        font-size:42px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+    <div class="logo">Tep 3/3 CPPS</div>
+
+    <div class="menu">
+        <h href="#">ออกจากระบบ</h>
+        <a href="#">Memory</a>
+        <a href="#">Archive</a>
+        <a href="#">About</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-box">
+
+        <!-- LEFT -->
+
+        <div class="left" data-aos="fade-right" style="background-color: #f0f0f0; height: 400px; border-radius: 20px; padding: 30px;">
+
+            <h1>
+                TEP67<br>
+                ความทรงจำ
+            </h1>
+
+            <p>
+                ยินดีต้อนรับสู่ ที่บันทึกและจัดเก็บทุกช่วงเวลาที่มีความหมายทั้งภาพถ่าย วิดีโอ
+            </p>
+
+            <div class="buttons">
+                <button class="btn btn-primary">
+                    เริ่มดู
+                </button>
+
+                <button class="btn btn-secondary">
+                    ดูเพิ่มเติม
+                </button>
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="memory-card">
+
+            <div class="memory-title">
+                ความทรงจำล่าสุด
+            </div>
+
+            <div class="memory-list">
+
+                <div class="memory-item">
+                     ทะเล
+                </div>
+
+                <div class="memory-item">
+                    เกมกับเพื่อน
+                </div>
+
+                <div class="memory-item">
+                    หน้าตา
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<script>
+    const buttons = document.querySelectorAll('.menu h');
+    
+    buttons.forEach(button => {
+        button.addEventListener('click', () => {
+            window.location.href = 'index.html';
+        });
+    });
+</script>
+</body>
+</html>

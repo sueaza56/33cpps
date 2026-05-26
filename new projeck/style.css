@@ -1,0 +1,24 @@
+.loginmain {
+    background-image:url('2_3.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+body {
+    font-family: 'Itim', cursive;
+    margin: 0;
+    min-height: 100vh;
+    background-color: #090b15;
+    color: #000000;
+}
+button.login {
+    height: 35px;
+    width: 150px;
+    background: white;
+    color: black;
+    cursor: pointer;
+}
+button.login:hover {
+    background-color: rgb(0, 247, 255);
+    color: black;
+}

@@ -1,0 +1,150 @@
+body{
+    background-image:url('1_3.jpg');
+    background-size: cover;
+    background-position: center;
+    color:#111;}
+
+
+
+
+/* ===== BODY ===== */
+
+body{
+    margin:0;
+    background-image: url(1_3.jpg);
+    background-size: cover;
+    font-family:Arial,sans-serif;
+    overflow-x:hidden;
+}
+
+/* ===== SECTION ===== */
+
+.apple-section{
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background-image:url(1_3.jpg
+    );
+    background-size:cover;
+    background-position:center;
+}
+
+/* ===== CARD ===== */
+
+.apple-card{
+
+    width:420px;
+
+    padding:50px;
+
+    border-radius:32px;
+
+    background-color:white;
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:
+    0 10px 40px rgba(0,0,0,0.08);
+
+    text-align:center;
+
+    animation:
+    fadeUp 1.2s ease;
+
+    transition:
+    transform 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+/* ===== HOVER ===== */
+
+.apple-card:hover{
+
+    transform:
+    translateY(-10px)
+    scale(1.02);
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,0.12);
+}
+
+/* ===== TEXT ===== */
+
+.apple-card h1{
+
+    font-size:48px;
+
+    margin-bottom:15px;
+
+    color:#111;
+
+    letter-spacing:-2px;
+}
+
+.apple-card p{
+
+    color: #666;
+
+    font-size:18px;
+
+    margin-bottom:30px;
+
+    line-height:1.6;
+}
+
+/* ===== BUTTON ===== */
+
+.apple-card button{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:999px;
+
+    background:#111;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.apple-card button:hover{
+
+    transform:scale(1.05);
+
+    background:green;
+}
+
+/* ===== ANIMATION ===== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(60px)
+        scale(0.95);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0)
+        scale(1);
+    }
+}
